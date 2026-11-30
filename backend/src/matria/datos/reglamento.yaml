@@ -1,0 +1,17 @@
+# Parámetros del reglamento de matrícula usados por el motor de reglas.
+# Valores ILUSTRATIVOS y configurables: no corresponden a la normativa oficial.
+periodo: "2027-I"
+nota_aprobatoria: 11
+creditos:
+  minimo: 12                     # mínimo por periodo, salvo que falten menos para egresar
+  maximo_regular: 20
+  maximo_destacado: 26           # rendimiento destacado (proxy del tercio superior)
+  maximo_riesgo: 16              # estudiantes en riesgo académico
+  maximo_con_excepcion: 24       # tope con excepción aprobada (o el límite propio si es mayor)
+rendimiento:
+  promedio_destacado: 15.0       # promedio ponderado mínimo para rendimiento destacado
+  desaprobaciones_riesgo: 2      # nº de veces desaprobado un mismo curso -> riesgo académico
+horario:
+  tolerancia_minutos: 0          # solapamiento permitido entre bloques
+coordinacion:
+  aprobacion_obligatoria: true   # invariante del sistema: nunca se confirma sin coordinación

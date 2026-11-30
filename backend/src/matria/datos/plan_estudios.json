@@ -1,0 +1,540 @@
+{
+  "escuela": "Ingeniería de Sistemas",
+  "plan": "Plan ilustrativo 2024 (datos ficticios)",
+  "nota_aprobatoria": 11,
+  "cursos": [
+    {
+      "codigo": "IS101",
+      "nombre": "Programación y Computación",
+      "ciclo": 1,
+      "creditos": 4,
+      "prerrequisitos": [],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS102",
+      "nombre": "Matemática Básica",
+      "ciclo": 1,
+      "creditos": 4,
+      "prerrequisitos": [],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS103",
+      "nombre": "Introducción a la Ingeniería de Sistemas",
+      "ciclo": 1,
+      "creditos": 3,
+      "prerrequisitos": [],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS104",
+      "nombre": "Redacción y Técnicas de Comunicación",
+      "ciclo": 1,
+      "creditos": 3,
+      "prerrequisitos": [],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS105",
+      "nombre": "Desarrollo Personal y Liderazgo",
+      "ciclo": 1,
+      "creditos": 2,
+      "prerrequisitos": [],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS201",
+      "nombre": "Algorítmica I",
+      "ciclo": 2,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS101"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS202",
+      "nombre": "Cálculo I",
+      "ciclo": 2,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS102"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS203",
+      "nombre": "Física I",
+      "ciclo": 2,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS102"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS204",
+      "nombre": "Matemática Discreta",
+      "ciclo": 2,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS102"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS205",
+      "nombre": "Economía General",
+      "ciclo": 2,
+      "creditos": 3,
+      "prerrequisitos": [],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS301",
+      "nombre": "Algorítmica II",
+      "ciclo": 3,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS201"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS302",
+      "nombre": "Cálculo II",
+      "ciclo": 3,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS202"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS303",
+      "nombre": "Física II",
+      "ciclo": 3,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS203",
+        "IS202"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS304",
+      "nombre": "Estadística y Probabilidades",
+      "ciclo": 3,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS202"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS305",
+      "nombre": "Organización y Administración",
+      "ciclo": 3,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS103"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS401",
+      "nombre": "Estructura de Datos",
+      "ciclo": 4,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS301",
+        "IS204"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS402",
+      "nombre": "Algorítmica III",
+      "ciclo": 4,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS301"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS403",
+      "nombre": "Sistemas Digitales",
+      "ciclo": 4,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS303"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS404",
+      "nombre": "Investigación Operativa I",
+      "ciclo": 4,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS304",
+        "IS302"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS405",
+      "nombre": "Contabilidad y Finanzas",
+      "ciclo": 4,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS205"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS501",
+      "nombre": "Base de Datos I",
+      "ciclo": 5,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS401"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS502",
+      "nombre": "Arquitectura de Computadoras",
+      "ciclo": 5,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS403"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS503",
+      "nombre": "Teoría General de Sistemas",
+      "ciclo": 5,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS305"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS504",
+      "nombre": "Investigación Operativa II",
+      "ciclo": 5,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS404"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS505",
+      "nombre": "Análisis y Diseño de Sistemas",
+      "ciclo": 5,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS401",
+        "IS305"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS601",
+      "nombre": "Base de Datos II",
+      "ciclo": 6,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS501"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS602",
+      "nombre": "Sistemas Operativos",
+      "ciclo": 6,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS502",
+        "IS401"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS603",
+      "nombre": "Ingeniería de Software I",
+      "ciclo": 6,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS505"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS604",
+      "nombre": "Redes y Comunicaciones I",
+      "ciclo": 6,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS502"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS605",
+      "nombre": "Simulación de Sistemas",
+      "ciclo": 6,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS504"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS701",
+      "nombre": "Ingeniería de Software II",
+      "ciclo": 7,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS603"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS702",
+      "nombre": "Redes y Comunicaciones II",
+      "ciclo": 7,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS604"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS703",
+      "nombre": "Inteligencia Artificial",
+      "ciclo": 7,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS402",
+        "IS304"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS704",
+      "nombre": "Gestión de Procesos de Negocio",
+      "ciclo": 7,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS503"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS705",
+      "nombre": "Desarrollo Web",
+      "ciclo": 7,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS501"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS801",
+      "nombre": "Gestión de Proyectos de TI",
+      "ciclo": 8,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS701"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS802",
+      "nombre": "Seguridad de la Información",
+      "ciclo": 8,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS702"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS803",
+      "nombre": "Minería de Datos",
+      "ciclo": 8,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS601",
+        "IS703"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS804",
+      "nombre": "Arquitectura Empresarial",
+      "ciclo": 8,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS704"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS805",
+      "nombre": "Computación en la Nube",
+      "ciclo": 8,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS602",
+        "IS702"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS901",
+      "nombre": "Taller de Tesis I",
+      "ciclo": 9,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS801"
+      ],
+      "creditos_requeridos": 160,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS902",
+      "nombre": "Auditoría de Sistemas",
+      "ciclo": 9,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS802"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS903",
+      "nombre": "Prácticas Pre-profesionales",
+      "ciclo": 9,
+      "creditos": 3,
+      "prerrequisitos": [],
+      "creditos_requeridos": 150,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS904",
+      "nombre": "Electivo: Ciencia de Datos",
+      "ciclo": 9,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS803"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "electivo"
+    },
+    {
+      "codigo": "IS905",
+      "nombre": "Electivo: DevOps y Entrega Continua",
+      "ciclo": 9,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS805",
+        "IS701"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "electivo"
+    },
+    {
+      "codigo": "IS1001",
+      "nombre": "Taller de Tesis II",
+      "ciclo": 10,
+      "creditos": 4,
+      "prerrequisitos": [
+        "IS901"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS1002",
+      "nombre": "Ética y Deontología Profesional",
+      "ciclo": 10,
+      "creditos": 2,
+      "prerrequisitos": [],
+      "creditos_requeridos": 140,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS1003",
+      "nombre": "Gobierno de TI",
+      "ciclo": 10,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS804",
+        "IS902"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "obligatorio"
+    },
+    {
+      "codigo": "IS1004",
+      "nombre": "Electivo: Transformación Digital",
+      "ciclo": 10,
+      "creditos": 3,
+      "prerrequisitos": [
+        "IS804"
+      ],
+      "creditos_requeridos": 0,
+      "tipo": "electivo"
+    }
+  ]
+}

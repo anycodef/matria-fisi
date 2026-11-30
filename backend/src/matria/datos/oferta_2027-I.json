@@ -1,0 +1,1856 @@
+{
+  "periodo": "2027-I",
+  "secciones": [
+    {
+      "id": "IS101-G1",
+      "curso": "IS101",
+      "grupo": "G1",
+      "docente": "Dra. Rosa Villanueva",
+      "capacidad": 35,
+      "matriculados": 31,
+      "bloques": [
+        {
+          "dia": "MA",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "302"
+        },
+        {
+          "dia": "JU",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Redes"
+        }
+      ]
+    },
+    {
+      "id": "IS101-G2",
+      "curso": "IS101",
+      "grupo": "G2",
+      "docente": "Dr. Luis Cárdenas",
+      "capacidad": 40,
+      "matriculados": 14,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "16:00",
+          "fin": "19:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "LU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 1"
+        }
+      ]
+    },
+    {
+      "id": "IS102-G1",
+      "curso": "IS102",
+      "grupo": "G1",
+      "docente": "Dra. Rosa Villanueva",
+      "capacidad": 40,
+      "matriculados": 18,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "302"
+        },
+        {
+          "dia": "MA",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 4"
+        }
+      ]
+    },
+    {
+      "id": "IS102-G2",
+      "curso": "IS102",
+      "grupo": "G2",
+      "docente": "Mg. Lucía Benavides",
+      "capacidad": 40,
+      "matriculados": 13,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "MI",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Datos"
+        }
+      ]
+    },
+    {
+      "id": "IS103-G1",
+      "curso": "IS103",
+      "grupo": "G1",
+      "docente": "Dra. Rosa Villanueva",
+      "capacidad": 40,
+      "matriculados": 35,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "teoria",
+          "aula": "201"
+        },
+        {
+          "dia": "LU",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "practica",
+          "aula": "301"
+        }
+      ]
+    },
+    {
+      "id": "IS103-G2",
+      "curso": "IS103",
+      "grupo": "G2",
+      "docente": "Mg. Lucía Benavides",
+      "capacidad": 35,
+      "matriculados": 16,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "teoria",
+          "aula": "203"
+        },
+        {
+          "dia": "LU",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "practica",
+          "aula": "102"
+        }
+      ]
+    },
+    {
+      "id": "IS104-G1",
+      "curso": "IS104",
+      "grupo": "G1",
+      "docente": "Dra. Carmen Alarcón",
+      "capacidad": 45,
+      "matriculados": 32,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "JU",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "practica",
+          "aula": "302"
+        }
+      ]
+    },
+    {
+      "id": "IS104-G2",
+      "curso": "IS104",
+      "grupo": "G2",
+      "docente": "Mg. Patricia Núñez",
+      "capacidad": 35,
+      "matriculados": 19,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "LU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "practica",
+          "aula": "202"
+        }
+      ]
+    },
+    {
+      "id": "IS105-G1",
+      "curso": "IS105",
+      "grupo": "G1",
+      "docente": "Mg. Lucía Benavides",
+      "capacidad": 35,
+      "matriculados": 17,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "teoria",
+          "aula": "301"
+        }
+      ]
+    },
+    {
+      "id": "IS105-G2",
+      "curso": "IS105",
+      "grupo": "G2",
+      "docente": "Dr. Hugo Medina",
+      "capacidad": 40,
+      "matriculados": 20,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "teoria",
+          "aula": "302"
+        }
+      ]
+    },
+    {
+      "id": "IS201-G1",
+      "curso": "IS201",
+      "grupo": "G1",
+      "docente": "Ing. Raúl Chávez",
+      "capacidad": 45,
+      "matriculados": 26,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "201"
+        },
+        {
+          "dia": "VI",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 1"
+        }
+      ]
+    },
+    {
+      "id": "IS201-G2",
+      "curso": "IS201",
+      "grupo": "G2",
+      "docente": "Dr. Luis Cárdenas",
+      "capacidad": 40,
+      "matriculados": 13,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "101"
+        },
+        {
+          "dia": "MA",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 2"
+        }
+      ]
+    },
+    {
+      "id": "IS202-G1",
+      "curso": "IS202",
+      "grupo": "G1",
+      "docente": "Dra. Carmen Alarcón",
+      "capacidad": 45,
+      "matriculados": 40,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "18:00",
+          "fin": "21:00",
+          "tipo": "teoria",
+          "aula": "201"
+        },
+        {
+          "dia": "MA",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 3"
+        }
+      ]
+    },
+    {
+      "id": "IS202-G2",
+      "curso": "IS202",
+      "grupo": "G2",
+      "docente": "Mg. Ricardo Flores",
+      "capacidad": 40,
+      "matriculados": 34,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "16:00",
+          "fin": "19:00",
+          "tipo": "teoria",
+          "aula": "103"
+        },
+        {
+          "dia": "MI",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 2"
+        }
+      ]
+    },
+    {
+      "id": "IS203-G1",
+      "curso": "IS203",
+      "grupo": "G1",
+      "docente": "Dr. Fernando Ríos",
+      "capacidad": 40,
+      "matriculados": 13,
+      "bloques": [
+        {
+          "dia": "MI",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "MA",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 4"
+        }
+      ]
+    },
+    {
+      "id": "IS203-G2",
+      "curso": "IS203",
+      "grupo": "G2",
+      "docente": "Dr. Fernando Ríos",
+      "capacidad": 35,
+      "matriculados": 14,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "10:00",
+          "fin": "13:00",
+          "tipo": "teoria",
+          "aula": "203"
+        },
+        {
+          "dia": "JU",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Datos"
+        }
+      ]
+    },
+    {
+      "id": "IS204-G1",
+      "curso": "IS204",
+      "grupo": "G1",
+      "docente": "Dr. Fernando Ríos",
+      "capacidad": 35,
+      "matriculados": 16,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "VI",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "practica",
+          "aula": "201"
+        }
+      ]
+    },
+    {
+      "id": "IS204-G2",
+      "curso": "IS204",
+      "grupo": "G2",
+      "docente": "Ing. Raúl Chávez",
+      "capacidad": 35,
+      "matriculados": 23,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "JU",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "practica",
+          "aula": "302"
+        }
+      ]
+    },
+    {
+      "id": "IS205-G1",
+      "curso": "IS205",
+      "grupo": "G1",
+      "docente": "Dr. Hugo Medina",
+      "capacidad": 35,
+      "matriculados": 29,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "302"
+        },
+        {
+          "dia": "MI",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "practica",
+          "aula": "203"
+        }
+      ]
+    },
+    {
+      "id": "IS205-G2",
+      "curso": "IS205",
+      "grupo": "G2",
+      "docente": "Dr. Luis Cárdenas",
+      "capacidad": 45,
+      "matriculados": 40,
+      "bloques": [
+        {
+          "dia": "MA",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "MI",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "practica",
+          "aula": "102"
+        }
+      ]
+    },
+    {
+      "id": "IS301-G1",
+      "curso": "IS301",
+      "grupo": "G1",
+      "docente": "Mg. Ricardo Flores",
+      "capacidad": 45,
+      "matriculados": 15,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "08:00",
+          "fin": "11:00",
+          "tipo": "teoria",
+          "aula": "101"
+        },
+        {
+          "dia": "MI",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Datos"
+        }
+      ]
+    },
+    {
+      "id": "IS301-G2",
+      "curso": "IS301",
+      "grupo": "G2",
+      "docente": "Mg. Ricardo Flores",
+      "capacidad": 45,
+      "matriculados": 13,
+      "bloques": [
+        {
+          "dia": "MA",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "203"
+        },
+        {
+          "dia": "JU",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 3"
+        }
+      ]
+    },
+    {
+      "id": "IS302-G1",
+      "curso": "IS302",
+      "grupo": "G1",
+      "docente": "Mg. Jorge Salazar",
+      "capacidad": 45,
+      "matriculados": 19,
+      "bloques": [
+        {
+          "dia": "MA",
+          "inicio": "08:00",
+          "fin": "11:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "JU",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 1"
+        }
+      ]
+    },
+    {
+      "id": "IS302-G2",
+      "curso": "IS302",
+      "grupo": "G2",
+      "docente": "Mg. Silvia Espinoza",
+      "capacidad": 45,
+      "matriculados": 19,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "MI",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Datos"
+        }
+      ]
+    },
+    {
+      "id": "IS303-G1",
+      "curso": "IS303",
+      "grupo": "G1",
+      "docente": "Mg. Silvia Espinoza",
+      "capacidad": 40,
+      "matriculados": 30,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "10:00",
+          "fin": "13:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "VI",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Datos"
+        }
+      ]
+    },
+    {
+      "id": "IS303-G2",
+      "curso": "IS303",
+      "grupo": "G2",
+      "docente": "Mg. Silvia Espinoza",
+      "capacidad": 35,
+      "matriculados": 11,
+      "bloques": [
+        {
+          "dia": "MI",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "203"
+        },
+        {
+          "dia": "VI",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 1"
+        }
+      ]
+    },
+    {
+      "id": "IS304-G1",
+      "curso": "IS304",
+      "grupo": "G1",
+      "docente": "Mg. Andrés Ponce",
+      "capacidad": 35,
+      "matriculados": 19,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "teoria",
+          "aula": "302"
+        },
+        {
+          "dia": "SA",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "practica",
+          "aula": "101"
+        }
+      ]
+    },
+    {
+      "id": "IS304-G2",
+      "curso": "IS304",
+      "grupo": "G2",
+      "docente": "Mg. Jorge Salazar",
+      "capacidad": 40,
+      "matriculados": 13,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "MA",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "practica",
+          "aula": "201"
+        }
+      ]
+    },
+    {
+      "id": "IS305-G1",
+      "curso": "IS305",
+      "grupo": "G1",
+      "docente": "Dr. Luis Cárdenas",
+      "capacidad": 45,
+      "matriculados": 41,
+      "bloques": [
+        {
+          "dia": "MI",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "teoria",
+          "aula": "201"
+        },
+        {
+          "dia": "VI",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "practica",
+          "aula": "101"
+        }
+      ]
+    },
+    {
+      "id": "IS305-G2",
+      "curso": "IS305",
+      "grupo": "G2",
+      "docente": "Ing. Miguel Paredes",
+      "capacidad": 35,
+      "matriculados": 31,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "SA",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "practica",
+          "aula": "102"
+        }
+      ]
+    },
+    {
+      "id": "IS401-G1",
+      "curso": "IS401",
+      "grupo": "G1",
+      "docente": "Dra. Teresa Gamarra",
+      "capacidad": 40,
+      "matriculados": 17,
+      "bloques": [
+        {
+          "dia": "MA",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "201"
+        },
+        {
+          "dia": "MI",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Datos"
+        }
+      ]
+    },
+    {
+      "id": "IS401-G2",
+      "curso": "IS401",
+      "grupo": "G2",
+      "docente": "Ing. Raúl Chávez",
+      "capacidad": 35,
+      "matriculados": 21,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "VI",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 2"
+        }
+      ]
+    },
+    {
+      "id": "IS402-G1",
+      "curso": "IS402",
+      "grupo": "G1",
+      "docente": "Dra. Mónica Herrera",
+      "capacidad": 40,
+      "matriculados": 17,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "18:00",
+          "fin": "21:00",
+          "tipo": "teoria",
+          "aula": "101"
+        },
+        {
+          "dia": "MI",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Datos"
+        }
+      ]
+    },
+    {
+      "id": "IS402-G2",
+      "curso": "IS402",
+      "grupo": "G2",
+      "docente": "Mg. Patricia Núñez",
+      "capacidad": 35,
+      "matriculados": 12,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "18:00",
+          "fin": "21:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "VI",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Datos"
+        }
+      ]
+    },
+    {
+      "id": "IS403-G1",
+      "curso": "IS403",
+      "grupo": "G1",
+      "docente": "Dr. Luis Cárdenas",
+      "capacidad": 45,
+      "matriculados": 28,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "teoria",
+          "aula": "103"
+        },
+        {
+          "dia": "VI",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "practica",
+          "aula": "203"
+        }
+      ]
+    },
+    {
+      "id": "IS403-G2",
+      "curso": "IS403",
+      "grupo": "G2",
+      "docente": "Mg. Patricia Núñez",
+      "capacidad": 40,
+      "matriculados": 9,
+      "bloques": [
+        {
+          "dia": "MA",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "teoria",
+          "aula": "203"
+        },
+        {
+          "dia": "VI",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "practica",
+          "aula": "301"
+        }
+      ]
+    },
+    {
+      "id": "IS404-G1",
+      "curso": "IS404",
+      "grupo": "G1",
+      "docente": "Ing. Miguel Paredes",
+      "capacidad": 45,
+      "matriculados": 20,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "102"
+        },
+        {
+          "dia": "MI",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "practica",
+          "aula": "301"
+        }
+      ]
+    },
+    {
+      "id": "IS404-G2",
+      "curso": "IS404",
+      "grupo": "G2",
+      "docente": "Ing. Miguel Paredes",
+      "capacidad": 35,
+      "matriculados": 26,
+      "bloques": [
+        {
+          "dia": "MI",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "SA",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "practica",
+          "aula": "101"
+        }
+      ]
+    },
+    {
+      "id": "IS405-G1",
+      "curso": "IS405",
+      "grupo": "G1",
+      "docente": "Dra. Carmen Alarcón",
+      "capacidad": 40,
+      "matriculados": 15,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "teoria",
+          "aula": "203"
+        },
+        {
+          "dia": "VI",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "practica",
+          "aula": "302"
+        }
+      ]
+    },
+    {
+      "id": "IS405-G2",
+      "curso": "IS405",
+      "grupo": "G2",
+      "docente": "Mg. Lucía Benavides",
+      "capacidad": 40,
+      "matriculados": 22,
+      "bloques": [
+        {
+          "dia": "SA",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "teoria",
+          "aula": "103"
+        },
+        {
+          "dia": "JU",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "practica",
+          "aula": "201"
+        }
+      ]
+    },
+    {
+      "id": "IS501-G1",
+      "curso": "IS501",
+      "grupo": "G1",
+      "docente": "Dr. Fernando Ríos",
+      "capacidad": 45,
+      "matriculados": 32,
+      "bloques": [
+        {
+          "dia": "MI",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "103"
+        },
+        {
+          "dia": "LU",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 4"
+        }
+      ]
+    },
+    {
+      "id": "IS501-G2",
+      "curso": "IS501",
+      "grupo": "G2",
+      "docente": "Mg. Lucía Benavides",
+      "capacidad": 40,
+      "matriculados": 34,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "302"
+        },
+        {
+          "dia": "MA",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Datos"
+        }
+      ]
+    },
+    {
+      "id": "IS502-G1",
+      "curso": "IS502",
+      "grupo": "G1",
+      "docente": "Ing. Óscar Valdivia",
+      "capacidad": 40,
+      "matriculados": 24,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "103"
+        },
+        {
+          "dia": "MA",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 1"
+        }
+      ]
+    },
+    {
+      "id": "IS502-G2",
+      "curso": "IS502",
+      "grupo": "G2",
+      "docente": "Mg. Ricardo Flores",
+      "capacidad": 35,
+      "matriculados": 17,
+      "bloques": [
+        {
+          "dia": "MI",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "LU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 4"
+        }
+      ]
+    },
+    {
+      "id": "IS503-G1",
+      "curso": "IS503",
+      "grupo": "G1",
+      "docente": "Mg. Jorge Salazar",
+      "capacidad": 40,
+      "matriculados": 22,
+      "bloques": [
+        {
+          "dia": "MI",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "teoria",
+          "aula": "201"
+        },
+        {
+          "dia": "VI",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "practica",
+          "aula": "203"
+        }
+      ]
+    },
+    {
+      "id": "IS503-G2",
+      "curso": "IS503",
+      "grupo": "G2",
+      "docente": "Mg. Silvia Espinoza",
+      "capacidad": 45,
+      "matriculados": 31,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "VI",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "practica",
+          "aula": "203"
+        }
+      ]
+    },
+    {
+      "id": "IS504-G1",
+      "curso": "IS504",
+      "grupo": "G1",
+      "docente": "Dr. Hugo Medina",
+      "capacidad": 40,
+      "matriculados": 8,
+      "bloques": [
+        {
+          "dia": "MI",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "teoria",
+          "aula": "101"
+        },
+        {
+          "dia": "MA",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "practica",
+          "aula": "103"
+        }
+      ]
+    },
+    {
+      "id": "IS504-G2",
+      "curso": "IS504",
+      "grupo": "G2",
+      "docente": "Mg. Jorge Salazar",
+      "capacidad": 35,
+      "matriculados": 11,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "teoria",
+          "aula": "302"
+        },
+        {
+          "dia": "MI",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "practica",
+          "aula": "101"
+        }
+      ]
+    },
+    {
+      "id": "IS505-G1",
+      "curso": "IS505",
+      "grupo": "G1",
+      "docente": "Ing. Raúl Chávez",
+      "capacidad": 40,
+      "matriculados": 34,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "10:00",
+          "fin": "13:00",
+          "tipo": "teoria",
+          "aula": "103"
+        },
+        {
+          "dia": "MA",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 2"
+        }
+      ]
+    },
+    {
+      "id": "IS505-G2",
+      "curso": "IS505",
+      "grupo": "G2",
+      "docente": "Mg. Ricardo Flores",
+      "capacidad": 40,
+      "matriculados": 21,
+      "bloques": [
+        {
+          "dia": "MA",
+          "inicio": "18:00",
+          "fin": "21:00",
+          "tipo": "teoria",
+          "aula": "102"
+        },
+        {
+          "dia": "JU",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Datos"
+        }
+      ]
+    },
+    {
+      "id": "IS601-G1",
+      "curso": "IS601",
+      "grupo": "G1",
+      "docente": "Mg. Silvia Espinoza",
+      "capacidad": 45,
+      "matriculados": 28,
+      "bloques": [
+        {
+          "dia": "MA",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "JU",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 1"
+        }
+      ]
+    },
+    {
+      "id": "IS601-G2",
+      "curso": "IS601",
+      "grupo": "G2",
+      "docente": "Dr. Luis Cárdenas",
+      "capacidad": 40,
+      "matriculados": 39,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "08:00",
+          "fin": "11:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "MI",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 3"
+        }
+      ]
+    },
+    {
+      "id": "IS602-G1",
+      "curso": "IS602",
+      "grupo": "G1",
+      "docente": "Dra. Carmen Alarcón",
+      "capacidad": 35,
+      "matriculados": 28,
+      "bloques": [
+        {
+          "dia": "MA",
+          "inicio": "16:00",
+          "fin": "19:00",
+          "tipo": "teoria",
+          "aula": "302"
+        },
+        {
+          "dia": "VI",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 2"
+        }
+      ]
+    },
+    {
+      "id": "IS602-G2",
+      "curso": "IS602",
+      "grupo": "G2",
+      "docente": "Dra. Teresa Gamarra",
+      "capacidad": 40,
+      "matriculados": 14,
+      "bloques": [
+        {
+          "dia": "MI",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "VI",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 1"
+        }
+      ]
+    },
+    {
+      "id": "IS603-G1",
+      "curso": "IS603",
+      "grupo": "G1",
+      "docente": "Mg. Patricia Núñez",
+      "capacidad": 35,
+      "matriculados": 12,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "14:00",
+          "fin": "17:00",
+          "tipo": "teoria",
+          "aula": "203"
+        },
+        {
+          "dia": "MI",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Redes"
+        }
+      ]
+    },
+    {
+      "id": "IS603-G2",
+      "curso": "IS603",
+      "grupo": "G2",
+      "docente": "Ing. Óscar Valdivia",
+      "capacidad": 45,
+      "matriculados": 22,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "08:00",
+          "fin": "11:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "SA",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 2"
+        }
+      ]
+    },
+    {
+      "id": "IS604-G1",
+      "curso": "IS604",
+      "grupo": "G1",
+      "docente": "Dra. Teresa Gamarra",
+      "capacidad": 45,
+      "matriculados": 30,
+      "bloques": [
+        {
+          "dia": "MA",
+          "inicio": "08:00",
+          "fin": "11:00",
+          "tipo": "teoria",
+          "aula": "103"
+        },
+        {
+          "dia": "JU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Redes"
+        }
+      ]
+    },
+    {
+      "id": "IS605-G1",
+      "curso": "IS605",
+      "grupo": "G1",
+      "docente": "Ing. Miguel Paredes",
+      "capacidad": 35,
+      "matriculados": 25,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "teoria",
+          "aula": "101"
+        },
+        {
+          "dia": "LU",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "practica",
+          "aula": "103"
+        }
+      ]
+    },
+    {
+      "id": "IS701-G1",
+      "curso": "IS701",
+      "grupo": "G1",
+      "docente": "Dra. Carmen Alarcón",
+      "capacidad": 35,
+      "matriculados": 22,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "MI",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 3"
+        }
+      ]
+    },
+    {
+      "id": "IS702-G1",
+      "curso": "IS702",
+      "grupo": "G1",
+      "docente": "Dr. Fernando Ríos",
+      "capacidad": 40,
+      "matriculados": 31,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "18:00",
+          "fin": "21:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "MA",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 3"
+        }
+      ]
+    },
+    {
+      "id": "IS703-G1",
+      "curso": "IS703",
+      "grupo": "G1",
+      "docente": "Ing. Raúl Chávez",
+      "capacidad": 40,
+      "matriculados": 40,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "08:00",
+          "fin": "11:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "MI",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 3"
+        }
+      ]
+    },
+    {
+      "id": "IS703-G2",
+      "curso": "IS703",
+      "grupo": "G2",
+      "docente": "Mg. Jorge Salazar",
+      "capacidad": 45,
+      "matriculados": 29,
+      "bloques": [
+        {
+          "dia": "MA",
+          "inicio": "18:00",
+          "fin": "21:00",
+          "tipo": "teoria",
+          "aula": "103"
+        },
+        {
+          "dia": "JU",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 4"
+        }
+      ]
+    },
+    {
+      "id": "IS704-G1",
+      "curso": "IS704",
+      "grupo": "G1",
+      "docente": "Mg. Patricia Núñez",
+      "capacidad": 45,
+      "matriculados": 23,
+      "bloques": [
+        {
+          "dia": "MA",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "201"
+        },
+        {
+          "dia": "VI",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "practica",
+          "aula": "203"
+        }
+      ]
+    },
+    {
+      "id": "IS705-G1",
+      "curso": "IS705",
+      "grupo": "G1",
+      "docente": "Ing. Miguel Paredes",
+      "capacidad": 40,
+      "matriculados": 11,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "teoria",
+          "aula": "302"
+        },
+        {
+          "dia": "MA",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "practica",
+          "aula": "101"
+        }
+      ]
+    },
+    {
+      "id": "IS801-G1",
+      "curso": "IS801",
+      "grupo": "G1",
+      "docente": "Dra. Mónica Herrera",
+      "capacidad": 40,
+      "matriculados": 8,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "teoria",
+          "aula": "102"
+        },
+        {
+          "dia": "VI",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "practica",
+          "aula": "101"
+        }
+      ]
+    },
+    {
+      "id": "IS802-G1",
+      "curso": "IS802",
+      "grupo": "G1",
+      "docente": "Mg. Silvia Espinoza",
+      "capacidad": 45,
+      "matriculados": 32,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "teoria",
+          "aula": "302"
+        },
+        {
+          "dia": "JU",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "practica",
+          "aula": "301"
+        }
+      ]
+    },
+    {
+      "id": "IS803-G1",
+      "curso": "IS803",
+      "grupo": "G1",
+      "docente": "Dr. Hugo Medina",
+      "capacidad": 35,
+      "matriculados": 23,
+      "bloques": [
+        {
+          "dia": "MI",
+          "inicio": "10:00",
+          "fin": "13:00",
+          "tipo": "teoria",
+          "aula": "101"
+        },
+        {
+          "dia": "VI",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. Datos"
+        }
+      ]
+    },
+    {
+      "id": "IS804-G1",
+      "curso": "IS804",
+      "grupo": "G1",
+      "docente": "Mg. Andrés Ponce",
+      "capacidad": 45,
+      "matriculados": 34,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "103"
+        },
+        {
+          "dia": "LU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "practica",
+          "aula": "301"
+        }
+      ]
+    },
+    {
+      "id": "IS805-G1",
+      "curso": "IS805",
+      "grupo": "G1",
+      "docente": "Dra. Mónica Herrera",
+      "capacidad": 35,
+      "matriculados": 9,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "LU",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "practica",
+          "aula": "202"
+        }
+      ]
+    },
+    {
+      "id": "IS901-G1",
+      "curso": "IS901",
+      "grupo": "G1",
+      "docente": "Dra. Rosa Villanueva",
+      "capacidad": 45,
+      "matriculados": 26,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "18:00",
+          "fin": "21:00",
+          "tipo": "teoria",
+          "aula": "301"
+        },
+        {
+          "dia": "JU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 2"
+        }
+      ]
+    },
+    {
+      "id": "IS902-G1",
+      "curso": "IS902",
+      "grupo": "G1",
+      "docente": "Mg. Silvia Espinoza",
+      "capacidad": 40,
+      "matriculados": 17,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "teoria",
+          "aula": "201"
+        },
+        {
+          "dia": "MI",
+          "inicio": "08:00",
+          "fin": "10:00",
+          "tipo": "practica",
+          "aula": "203"
+        }
+      ]
+    },
+    {
+      "id": "IS903-G1",
+      "curso": "IS903",
+      "grupo": "G1",
+      "docente": "Dr. Hugo Medina",
+      "capacidad": 40,
+      "matriculados": 18,
+      "bloques": [
+        {
+          "dia": "VI",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "teoria",
+          "aula": "302"
+        },
+        {
+          "dia": "LU",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "practica",
+          "aula": "301"
+        }
+      ]
+    },
+    {
+      "id": "IS904-G1",
+      "curso": "IS904",
+      "grupo": "G1",
+      "docente": "Dra. Rosa Villanueva",
+      "capacidad": 40,
+      "matriculados": 23,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "103"
+        },
+        {
+          "dia": "MA",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "practica",
+          "aula": "302"
+        }
+      ]
+    },
+    {
+      "id": "IS905-G1",
+      "curso": "IS905",
+      "grupo": "G1",
+      "docente": "Mg. Andrés Ponce",
+      "capacidad": 45,
+      "matriculados": 40,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "MI",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "practica",
+          "aula": "103"
+        }
+      ]
+    },
+    {
+      "id": "IS1001-G1",
+      "curso": "IS1001",
+      "grupo": "G1",
+      "docente": "Mg. Patricia Núñez",
+      "capacidad": 25,
+      "matriculados": 9,
+      "bloques": [
+        {
+          "dia": "MI",
+          "inicio": "08:00",
+          "fin": "11:00",
+          "tipo": "teoria",
+          "aula": "202"
+        },
+        {
+          "dia": "VI",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "laboratorio",
+          "aula": "Lab. 3"
+        }
+      ]
+    },
+    {
+      "id": "IS1002-G1",
+      "curso": "IS1002",
+      "grupo": "G1",
+      "docente": "Dr. Fernando Ríos",
+      "capacidad": 35,
+      "matriculados": 11,
+      "bloques": [
+        {
+          "dia": "MI",
+          "inicio": "18:00",
+          "fin": "20:00",
+          "tipo": "teoria",
+          "aula": "101"
+        }
+      ]
+    },
+    {
+      "id": "IS1003-G1",
+      "curso": "IS1003",
+      "grupo": "G1",
+      "docente": "Ing. Óscar Valdivia",
+      "capacidad": 40,
+      "matriculados": 21,
+      "bloques": [
+        {
+          "dia": "LU",
+          "inicio": "20:00",
+          "fin": "22:00",
+          "tipo": "teoria",
+          "aula": "101"
+        },
+        {
+          "dia": "VI",
+          "inicio": "10:00",
+          "fin": "12:00",
+          "tipo": "practica",
+          "aula": "202"
+        }
+      ]
+    },
+    {
+      "id": "IS1004-G1",
+      "curso": "IS1004",
+      "grupo": "G1",
+      "docente": "Dr. Luis Cárdenas",
+      "capacidad": 45,
+      "matriculados": 8,
+      "bloques": [
+        {
+          "dia": "JU",
+          "inicio": "14:00",
+          "fin": "16:00",
+          "tipo": "teoria",
+          "aula": "102"
+        },
+        {
+          "dia": "SA",
+          "inicio": "16:00",
+          "fin": "18:00",
+          "tipo": "practica",
+          "aula": "301"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,714 @@
+{
+  "estudiantes": [
+    {
+      "codigo": "20200101",
+      "nombres": "Ana Lucía",
+      "apellidos": "Quispe Ramos",
+      "escuela": "Ingeniería de Sistemas",
+      "ingreso": "2024-I",
+      "perfil": "Rendimiento destacado (ciclo 6). Puede llevar hasta 26 créditos.",
+      "historial": [
+        {
+          "curso": "IS101",
+          "periodo": "2024-II",
+          "nota": 16
+        },
+        {
+          "curso": "IS102",
+          "periodo": "2024-II",
+          "nota": 18
+        },
+        {
+          "curso": "IS103",
+          "periodo": "2024-II",
+          "nota": 17
+        },
+        {
+          "curso": "IS104",
+          "periodo": "2024-II",
+          "nota": 18
+        },
+        {
+          "curso": "IS105",
+          "periodo": "2024-II",
+          "nota": 16
+        },
+        {
+          "curso": "IS201",
+          "periodo": "2025-I",
+          "nota": 20
+        },
+        {
+          "curso": "IS202",
+          "periodo": "2025-I",
+          "nota": 17
+        },
+        {
+          "curso": "IS203",
+          "periodo": "2025-I",
+          "nota": 13
+        },
+        {
+          "curso": "IS204",
+          "periodo": "2025-I",
+          "nota": 16
+        },
+        {
+          "curso": "IS205",
+          "periodo": "2025-I",
+          "nota": 17
+        },
+        {
+          "curso": "IS301",
+          "periodo": "2025-II",
+          "nota": 18
+        },
+        {
+          "curso": "IS302",
+          "periodo": "2025-II",
+          "nota": 17
+        },
+        {
+          "curso": "IS303",
+          "periodo": "2025-II",
+          "nota": 16
+        },
+        {
+          "curso": "IS304",
+          "periodo": "2025-II",
+          "nota": 20
+        },
+        {
+          "curso": "IS305",
+          "periodo": "2025-II",
+          "nota": 17
+        },
+        {
+          "curso": "IS401",
+          "periodo": "2026-I",
+          "nota": 17
+        },
+        {
+          "curso": "IS402",
+          "periodo": "2026-I",
+          "nota": 17
+        },
+        {
+          "curso": "IS403",
+          "periodo": "2026-I",
+          "nota": 15
+        },
+        {
+          "curso": "IS404",
+          "periodo": "2026-I",
+          "nota": 16
+        },
+        {
+          "curso": "IS405",
+          "periodo": "2026-I",
+          "nota": 17
+        },
+        {
+          "curso": "IS501",
+          "periodo": "2026-II",
+          "nota": 18
+        },
+        {
+          "curso": "IS502",
+          "periodo": "2026-II",
+          "nota": 20
+        },
+        {
+          "curso": "IS503",
+          "periodo": "2026-II",
+          "nota": 17
+        },
+        {
+          "curso": "IS504",
+          "periodo": "2026-II",
+          "nota": 17
+        },
+        {
+          "curso": "IS505",
+          "periodo": "2026-II",
+          "nota": 17
+        }
+      ]
+    },
+    {
+      "codigo": "20210202",
+      "nombres": "Bruno",
+      "apellidos": "Mamani Condori",
+      "escuela": "Ingeniería de Sistemas",
+      "ingreso": "2025-I",
+      "perfil": "Riesgo académico: desaprobó Algorítmica II dos veces. Debe priorizarla.",
+      "historial": [
+        {
+          "curso": "IS101",
+          "periodo": "2025-II",
+          "nota": 11
+        },
+        {
+          "curso": "IS102",
+          "periodo": "2025-II",
+          "nota": 13
+        },
+        {
+          "curso": "IS103",
+          "periodo": "2025-II",
+          "nota": 13
+        },
+        {
+          "curso": "IS104",
+          "periodo": "2025-II",
+          "nota": 11
+        },
+        {
+          "curso": "IS105",
+          "periodo": "2025-II",
+          "nota": 12
+        },
+        {
+          "curso": "IS201",
+          "periodo": "2026-I",
+          "nota": 11
+        },
+        {
+          "curso": "IS202",
+          "periodo": "2026-I",
+          "nota": 11
+        },
+        {
+          "curso": "IS203",
+          "periodo": "2026-I",
+          "nota": 11
+        },
+        {
+          "curso": "IS204",
+          "periodo": "2026-I",
+          "nota": 14
+        },
+        {
+          "curso": "IS205",
+          "periodo": "2026-I",
+          "nota": 15
+        },
+        {
+          "curso": "IS301",
+          "periodo": "2026-I",
+          "nota": 9
+        },
+        {
+          "curso": "IS301",
+          "periodo": "2026-II",
+          "nota": 10
+        },
+        {
+          "curso": "IS302",
+          "periodo": "2026-II",
+          "nota": 12
+        },
+        {
+          "curso": "IS303",
+          "periodo": "2026-II",
+          "nota": 12
+        },
+        {
+          "curso": "IS304",
+          "periodo": "2026-II",
+          "nota": 11
+        },
+        {
+          "curso": "IS305",
+          "periodo": "2026-II",
+          "nota": 12
+        }
+      ]
+    },
+    {
+      "codigo": "20190303",
+      "nombres": "Carla",
+      "apellidos": "Huamán Torres",
+      "escuela": "Ingeniería de Sistemas",
+      "ingreso": "2023-I",
+      "perfil": "Regular (ciclo 8). Aún no alcanza los créditos para Prácticas.",
+      "historial": [
+        {
+          "curso": "IS101",
+          "periodo": "2023-II",
+          "nota": 14
+        },
+        {
+          "curso": "IS102",
+          "periodo": "2023-II",
+          "nota": 16
+        },
+        {
+          "curso": "IS103",
+          "periodo": "2023-II",
+          "nota": 12
+        },
+        {
+          "curso": "IS104",
+          "periodo": "2023-II",
+          "nota": 14
+        },
+        {
+          "curso": "IS105",
+          "periodo": "2023-II",
+          "nota": 12
+        },
+        {
+          "curso": "IS201",
+          "periodo": "2024-I",
+          "nota": 15
+        },
+        {
+          "curso": "IS202",
+          "periodo": "2024-I",
+          "nota": 16
+        },
+        {
+          "curso": "IS203",
+          "periodo": "2024-I",
+          "nota": 16
+        },
+        {
+          "curso": "IS204",
+          "periodo": "2024-I",
+          "nota": 15
+        },
+        {
+          "curso": "IS205",
+          "periodo": "2024-I",
+          "nota": 14
+        },
+        {
+          "curso": "IS301",
+          "periodo": "2024-II",
+          "nota": 14
+        },
+        {
+          "curso": "IS302",
+          "periodo": "2024-II",
+          "nota": 14
+        },
+        {
+          "curso": "IS303",
+          "periodo": "2024-II",
+          "nota": 15
+        },
+        {
+          "curso": "IS304",
+          "periodo": "2024-II",
+          "nota": 13
+        },
+        {
+          "curso": "IS305",
+          "periodo": "2024-II",
+          "nota": 11
+        },
+        {
+          "curso": "IS401",
+          "periodo": "2025-I",
+          "nota": 15
+        },
+        {
+          "curso": "IS402",
+          "periodo": "2025-I",
+          "nota": 17
+        },
+        {
+          "curso": "IS403",
+          "periodo": "2025-I",
+          "nota": 15
+        },
+        {
+          "curso": "IS404",
+          "periodo": "2025-I",
+          "nota": 13
+        },
+        {
+          "curso": "IS405",
+          "periodo": "2025-I",
+          "nota": 14
+        },
+        {
+          "curso": "IS501",
+          "periodo": "2025-II",
+          "nota": 16
+        },
+        {
+          "curso": "IS502",
+          "periodo": "2025-II",
+          "nota": 13
+        },
+        {
+          "curso": "IS503",
+          "periodo": "2025-II",
+          "nota": 15
+        },
+        {
+          "curso": "IS504",
+          "periodo": "2025-II",
+          "nota": 15
+        },
+        {
+          "curso": "IS505",
+          "periodo": "2025-II",
+          "nota": 14
+        },
+        {
+          "curso": "IS601",
+          "periodo": "2026-I",
+          "nota": 13
+        },
+        {
+          "curso": "IS602",
+          "periodo": "2026-I",
+          "nota": 15
+        },
+        {
+          "curso": "IS603",
+          "periodo": "2026-I",
+          "nota": 14
+        },
+        {
+          "curso": "IS604",
+          "periodo": "2026-I",
+          "nota": 15
+        },
+        {
+          "curso": "IS605",
+          "periodo": "2026-I",
+          "nota": 12
+        },
+        {
+          "curso": "IS701",
+          "periodo": "2026-II",
+          "nota": 14
+        },
+        {
+          "curso": "IS702",
+          "periodo": "2026-II",
+          "nota": 13
+        },
+        {
+          "curso": "IS703",
+          "periodo": "2026-II",
+          "nota": 14
+        },
+        {
+          "curso": "IS704",
+          "periodo": "2026-II",
+          "nota": 14
+        }
+      ]
+    },
+    {
+      "codigo": "20250404",
+      "nombres": "Diego",
+      "apellidos": "Torres Huamaní",
+      "escuela": "Ingeniería de Sistemas",
+      "ingreso": "2026-I",
+      "perfil": "Estudiante regular de tercer ciclo.",
+      "historial": [
+        {
+          "curso": "IS101",
+          "periodo": "2026-I",
+          "nota": 14
+        },
+        {
+          "curso": "IS102",
+          "periodo": "2026-I",
+          "nota": 13
+        },
+        {
+          "curso": "IS103",
+          "periodo": "2026-I",
+          "nota": 12
+        },
+        {
+          "curso": "IS104",
+          "periodo": "2026-I",
+          "nota": 11
+        },
+        {
+          "curso": "IS105",
+          "periodo": "2026-I",
+          "nota": 12
+        },
+        {
+          "curso": "IS201",
+          "periodo": "2026-II",
+          "nota": 15
+        },
+        {
+          "curso": "IS202",
+          "periodo": "2026-II",
+          "nota": 12
+        },
+        {
+          "curso": "IS203",
+          "periodo": "2026-II",
+          "nota": 11
+        },
+        {
+          "curso": "IS204",
+          "periodo": "2026-II",
+          "nota": 11
+        },
+        {
+          "curso": "IS205",
+          "periodo": "2026-II",
+          "nota": 12
+        }
+      ]
+    },
+    {
+      "codigo": "20180505",
+      "nombres": "Elena",
+      "apellidos": "Rojas Villanueva",
+      "escuela": "Ingeniería de Sistemas",
+      "ingreso": "2022-I",
+      "perfil": "Por egresar: le faltan menos de 12 créditos.",
+      "historial": [
+        {
+          "curso": "IS101",
+          "periodo": "2022-II",
+          "nota": 17
+        },
+        {
+          "curso": "IS102",
+          "periodo": "2022-II",
+          "nota": 13
+        },
+        {
+          "curso": "IS103",
+          "periodo": "2022-II",
+          "nota": 16
+        },
+        {
+          "curso": "IS104",
+          "periodo": "2022-II",
+          "nota": 14
+        },
+        {
+          "curso": "IS105",
+          "periodo": "2022-II",
+          "nota": 15
+        },
+        {
+          "curso": "IS201",
+          "periodo": "2023-I",
+          "nota": 15
+        },
+        {
+          "curso": "IS202",
+          "periodo": "2023-I",
+          "nota": 16
+        },
+        {
+          "curso": "IS203",
+          "periodo": "2023-I",
+          "nota": 13
+        },
+        {
+          "curso": "IS204",
+          "periodo": "2023-I",
+          "nota": 14
+        },
+        {
+          "curso": "IS205",
+          "periodo": "2023-I",
+          "nota": 16
+        },
+        {
+          "curso": "IS301",
+          "periodo": "2023-II",
+          "nota": 13
+        },
+        {
+          "curso": "IS302",
+          "periodo": "2023-II",
+          "nota": 17
+        },
+        {
+          "curso": "IS303",
+          "periodo": "2023-II",
+          "nota": 14
+        },
+        {
+          "curso": "IS304",
+          "periodo": "2023-II",
+          "nota": 15
+        },
+        {
+          "curso": "IS305",
+          "periodo": "2023-II",
+          "nota": 15
+        },
+        {
+          "curso": "IS401",
+          "periodo": "2024-I",
+          "nota": 16
+        },
+        {
+          "curso": "IS402",
+          "periodo": "2024-I",
+          "nota": 16
+        },
+        {
+          "curso": "IS403",
+          "periodo": "2024-I",
+          "nota": 17
+        },
+        {
+          "curso": "IS404",
+          "periodo": "2024-I",
+          "nota": 16
+        },
+        {
+          "curso": "IS405",
+          "periodo": "2024-I",
+          "nota": 17
+        },
+        {
+          "curso": "IS501",
+          "periodo": "2024-II",
+          "nota": 13
+        },
+        {
+          "curso": "IS502",
+          "periodo": "2024-II",
+          "nota": 17
+        },
+        {
+          "curso": "IS503",
+          "periodo": "2024-II",
+          "nota": 16
+        },
+        {
+          "curso": "IS504",
+          "periodo": "2024-II",
+          "nota": 12
+        },
+        {
+          "curso": "IS505",
+          "periodo": "2024-II",
+          "nota": 13
+        },
+        {
+          "curso": "IS601",
+          "periodo": "2025-I",
+          "nota": 15
+        },
+        {
+          "curso": "IS602",
+          "periodo": "2025-I",
+          "nota": 13
+        },
+        {
+          "curso": "IS603",
+          "periodo": "2025-I",
+          "nota": 17
+        },
+        {
+          "curso": "IS604",
+          "periodo": "2025-I",
+          "nota": 17
+        },
+        {
+          "curso": "IS605",
+          "periodo": "2025-I",
+          "nota": 16
+        },
+        {
+          "curso": "IS701",
+          "periodo": "2025-II",
+          "nota": 16
+        },
+        {
+          "curso": "IS702",
+          "periodo": "2025-II",
+          "nota": 12
+        },
+        {
+          "curso": "IS703",
+          "periodo": "2025-II",
+          "nota": 16
+        },
+        {
+          "curso": "IS704",
+          "periodo": "2025-II",
+          "nota": 14
+        },
+        {
+          "curso": "IS705",
+          "periodo": "2025-II",
+          "nota": 15
+        },
+        {
+          "curso": "IS801",
+          "periodo": "2026-I",
+          "nota": 14
+        },
+        {
+          "curso": "IS802",
+          "periodo": "2026-I",
+          "nota": 16
+        },
+        {
+          "curso": "IS803",
+          "periodo": "2026-I",
+          "nota": 15
+        },
+        {
+          "curso": "IS804",
+          "periodo": "2026-I",
+          "nota": 17
+        },
+        {
+          "curso": "IS805",
+          "periodo": "2026-I",
+          "nota": 13
+        },
+        {
+          "curso": "IS901",
+          "periodo": "2026-II",
+          "nota": 17
+        },
+        {
+          "curso": "IS902",
+          "periodo": "2026-II",
+          "nota": 14
+        },
+        {
+          "curso": "IS903",
+          "periodo": "2026-II",
+          "nota": 17
+        },
+        {
+          "curso": "IS904",
+          "periodo": "2026-II",
+          "nota": 15
+        },
+        {
+          "curso": "IS905",
+          "periodo": "2026-II",
+          "nota": 13
+        },
+        {
+          "curso": "IS1002",
+          "periodo": "2026-II",
+          "nota": 16
+        },
+        {
+          "curso": "IS1004",
+          "periodo": "2026-II",
+          "nota": 12
+        }
+      ]
+    }
+  ]
+}
