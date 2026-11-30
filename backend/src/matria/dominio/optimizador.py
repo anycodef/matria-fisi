@@ -64,11 +64,16 @@ def buscar_combinaciones(
     fijas = [f.upper() for f in (fijas or [])]
     candidatos: dict[str, list[Seccion]] = {}
     sin_vacantes: list[str] = []
+    liberadas: list[str] = []
     for c in cursos:
         opciones = [s for s in cat.secciones_de(c) if s.vacantes > 0]
         fija = next((f for f in fijas if f.startswith(c + "-")), None)
         if fija:
-            opciones = [s for s in opciones if s.id == fija]
+            con_fija = [s for s in opciones if s.id == fija]
+            if con_fija:
+                opciones = con_fija
+            else:  # la sección pedida no tiene vacantes: se liberan las demás del curso
+                liberadas.append(fija)
         if not opciones:
             sin_vacantes.append(c)
         candidatos[c] = opciones
@@ -97,6 +102,7 @@ def buscar_combinaciones(
     completas = bool(soluciones) and not sin_vacantes
 
     diagnostico = {
+        "fijas_liberadas": liberadas,
         "sin_vacantes": sin_vacantes,
         "pares_incompatibles": [],
         "descartar_sugerido": [],
