@@ -1,0 +1,41 @@
+[project]
+name = "matria"
+version = "0.1.0"
+description = "MatrIA FISI: multi-agent enrollment assistant (orchestrator + academic specialist) with mandatory coordination approval"
+authors = [
+    { name = "anycodef", email = "anycodefast1@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.14.0",
+    "fastapi>=0.165.0",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.4",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[project.scripts]
+matria = "matria:main"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E741", "E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
