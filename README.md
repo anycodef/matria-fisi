@@ -184,6 +184,8 @@ matria-fisi/
 - [`docs/arquitectura.md`](docs/arquitectura.md): componentes, secuencia, estados, bucle
   agéntico, motor de reglas, modelo de datos, trazas, garantías y decisiones de diseño.
 - [`docs/guia-demo.md`](docs/guia-demo.md): guion para presentar el sistema en 10 minutos.
+- [`docs/pruebas-confrontacion-adrian.md`](docs/pruebas-confrontacion-adrian.md): aporte
+  de Adrian con tres casos adversariales, criterios de aceptación y controles de integración.
 
 ## Licencia
 
