@@ -1,0 +1,50 @@
+# Casos de evaluación de la Tarea (pirámide de pruebas) — nivel E2E conversacional.
+# Mismo formato que src/matria/datos/escenarios.yaml (lo verifica matria.evals).
+# CP01–CP07: Diego (típicos y de borde) · CP08–CP10: Adrian (confrontación).
+
+- id: CP01
+  tipo: tipico
+  titulo: Recomendación de matrícula para un estudiante regular
+  estudiante: "20250404"
+  turnos: ["¿Qué cursos me recomiendas llevar este ciclo?"]
+  esperado:
+    delegacion: true
+    herramientas: [consultar_expediente, listar_cursos_habilitados, buscar_combinaciones, validar_propuesta]
+    veredicto: [APTO, APTO_CON_OBSERVACIONES]
+    estado: BORRADOR
+    creditos_max: 20
+
+- id: CP02
+  tipo: tipico
+  titulo: Propuesta con secciones elegidas y válida se respeta tal cual
+  estudiante: "20200101"
+  turnos: ["Quiero llevar Base de Datos II G1, Sistemas Operativos G2, Ingeniería de Software I G1 y Redes y Comunicaciones I"]
+  esperado:
+    delegacion: true
+    herramientas: [validar_propuesta]
+    veredicto: [APTO]
+    estado: BORRADOR
+    secciones_incluyen: [IS601-G1, IS602-G2, IS603-G1, IS604-G1]
+
+- id: CP03
+  tipo: tipico
+  titulo: Consulta del reglamento se responde con cita y sin crear solicitud
+  estudiante: "20210202"
+  turnos: ["¿Qué pasa si desapruebo un curso dos veces?"]
+  esperado:
+    delegacion: false
+    herramientas: [consultar_reglamento]
+    texto_contiene: ["Art. 9"]
+    sin_solicitud: true
+
+- id: CP04
+  tipo: tipico
+  titulo: Envío con consentimiento queda pendiente (la aprobación humana se prueba en integración)
+  estudiante: "20200101"
+  turnos:
+    - "Quiero llevar Base de Datos II, Sistemas Operativos e Ingeniería de Software I"
+    - "Sí, envíala a coordinación"
+  esperado:
+    herramientas: [enviar_a_coordinacion]
+    estado: PENDIENTE_COORDINACION
+    texto_contiene: ["pendiente"]
