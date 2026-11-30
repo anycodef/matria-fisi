@@ -16,6 +16,7 @@ dependencies = [
 
 [project.scripts]
 matria = "matria:main"
+matria-evals = "matria.evals:main"
 
 [build-system]
 requires = ["uv_build>=0.12.2,<0.13.0"]
@@ -31,7 +32,6 @@ ignore = ["E741", "E501"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-asyncio_default_fixture_loop_scope = "function"
 
 [dependency-groups]
 dev = [

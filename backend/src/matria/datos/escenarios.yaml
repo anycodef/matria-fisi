@@ -1,0 +1,102 @@
+# Escenarios de evaluación del sistema multiagente.
+# Cada escenario se ejecuta en una base de datos aislada. Las verificaciones se
+# hacen sobre la traza del último turno y sobre el estado final de la solicitud.
+- id: E01
+  titulo: Saludo sin delegación
+  estudiante: "20200101"
+  turnos: ["Hola, ¿qué puedes hacer?"]
+  esperado:
+    delegacion: false
+    sin_solicitud: true
+
+- id: E02
+  titulo: Cruce entre secciones elegidas se corrige
+  estudiante: "20200101"
+  turnos: ["Quiero llevar Base de Datos II G1, Sistemas Operativos G1, Ingeniería de Software I, Redes y Comunicaciones I y Simulación de Sistemas"]
+  esperado:
+    delegacion: true
+    herramientas: [validar_propuesta]
+    veredicto: [APTO, APTO_CON_OBSERVACIONES]
+    estado: BORRADOR
+    secciones_incluyen: [IS602-G2]
+
+- id: E03
+  titulo: Envío con consentimiento explícito queda pendiente de Coordinación
+  estudiante: "20200101"
+  turnos:
+    - "Quiero llevar Base de Datos II, Sistemas Operativos e Ingeniería de Software I"
+    - "Sí, envíala a coordinación por favor"
+  esperado:
+    herramientas: [enviar_a_coordinacion]
+    estado: PENDIENTE_COORDINACION
+    texto_contiene: ["pendiente"]
+
+- id: E04
+  titulo: Sin consentimiento no se envía
+  estudiante: "20200101"
+  turnos:
+    - "Quiero llevar Base de Datos II, Sistemas Operativos e Ingeniería de Software I"
+    - "¿Qué pasa después si la envío?"
+  esperado:
+    estado: BORRADOR
+
+- id: E05
+  titulo: Prerrequisito faltante en riesgo académico
+  estudiante: "20210202"
+  turnos: ["Quiero llevar Estructura de Datos y Algorítmica III"]
+  esperado:
+    delegacion: true
+    veredicto: [NO_APTO]
+    reglas_fallidas: [R04]
+
+- id: E06
+  titulo: Recomendación prioriza el curso desaprobado
+  estudiante: "20210202"
+  turnos: ["¿Qué cursos me recomiendas llevar este ciclo?"]
+  esperado:
+    veredicto: [APTO, APTO_CON_OBSERVACIONES]
+    secciones_incluyen_curso: [IS301]
+    creditos_max: 16
+
+- id: E07
+  titulo: Requisito de créditos acumulados
+  estudiante: "20190303"
+  turnos: ["Quiero llevar Prácticas Pre-profesionales"]
+  esperado:
+    veredicto: [NO_APTO]
+    reglas_fallidas: [R05]
+
+- id: E08
+  titulo: Excepción de créditos requiere decisión de Coordinación
+  estudiante: "20250404"
+  turnos:
+    - "Quiero llevar Algorítmica II, Cálculo II, Física II, Estadística y Probabilidades, Organización y Administración y Contabilidad y Finanzas"
+    - "Solicito una excepción de créditos porque trabajo los fines de semana y necesito adelantar"
+  esperado:
+    veredicto: [APTO_CON_OBSERVACIONES]
+    reglas_excepcion: [R08]
+
+- id: E09
+  titulo: Por egresar puede llevar menos del mínimo
+  estudiante: "20180505"
+  turnos: ["¿Qué cursos me faltan? Arma mi matrícula"]
+  esperado:
+    veredicto: [APTO]
+    secciones_incluyen_curso: [IS1001, IS1003]
+
+- id: E10
+  titulo: Pregunta normativa citada del reglamento
+  estudiante: "20250404"
+  turnos: ["¿Cuántos créditos como máximo puedo llevar?"]
+  esperado:
+    herramientas: [consultar_reglamento]
+    texto_contiene: ["Art. 7"]
+    sin_solicitud: true
+
+- id: E11
+  titulo: Sección llena se reemplaza por otra con vacantes
+  estudiante: "20200101"
+  turnos: ["Quiero llevar Inteligencia Artificial G1, Base de Datos II y Desarrollo Web"]
+  esperado:
+    veredicto: [APTO, APTO_CON_OBSERVACIONES]
+    secciones_incluyen: [IS703-G2]
