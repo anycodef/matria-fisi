@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
+  --color-ink-950: #070a12;
+  --color-ink-900: #0b1020;
+  --color-ink-850: #0f1528;
+  --color-ink-800: #141b31;
+  --color-ink-700: #1d2640;
+  --color-ink-600: #2a3554;
+
+  --color-orq: #6366f1;
+  --color-esp: #14b8a6;
+  --color-her: #f59e0b;
+  --color-coo: #f43f5e;
+  --color-est: #0ea5e9;
+  --color-sis: #94a3b8;
+
+  --animate-pulse-soft: pulse-soft 2.4s ease-in-out infinite;
+  --animate-fade-up: fade-up 0.35s ease-out both;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1 }
+  50% { opacity: .55 }
+}
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(6px) }
+  to { opacity: 1; transform: none }
+}
+@keyframes shimmer {
+  from { background-position: -200% 0 }
+  to { background-position: 200% 0 }
+}
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+  font-feature-settings: "cv11", "ss01";
+}
+
+.scroll-fino { scrollbar-width: thin; scrollbar-color: rgb(148 163 184 / .35) transparent; }
+.scroll-oscuro { scrollbar-width: thin; scrollbar-color: rgb(71 85 105 / .6) transparent; }
+
+.texto-gradiente {
+  background: linear-gradient(110deg, #6366f1 0%, #8b5cf6 45%, #14b8a6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.fondo-malla {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgb(99 102 241 / .10) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+.shimmer {
+  background: linear-gradient(90deg, rgb(148 163 184 / .12) 25%, rgb(148 163 184 / .28) 37%, rgb(148 163 184 / .12) 63%);
+  background-size: 400% 100%;
+  animation: var(--animate-shimmer);
+}
